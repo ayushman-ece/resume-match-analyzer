@@ -1,0 +1,19 @@
+We are looking for a Python Developer with knowledge of
+Python programming, SQL, machine learning, data analysis,
+Pandas, NumPy, Git, GitHub, REST API development and
+problem-solving skills.
+
+Responsibilities:
+- Develop Python applications.
+- Analyze and process datasets.
+- Build machine learning solutions.
+- Work with databases and APIs.
+- Collaborate with development teams.
+
+Requirements:
+- Strong Python programming skills.
+- Understanding of SQL and data structures.
+- Experience with Pandas and NumPy.
+- Knowledge of machine learning.
+- Familiarity with Git and GitHub.
+- Good communication and problem-solving skills.
